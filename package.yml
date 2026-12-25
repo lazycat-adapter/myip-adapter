@@ -4,7 +4,7 @@ name: MyIP
 description: A Better IP Toolbox
 author: jason5ng32
 license: https://github.com/jason5ng32/MyIP?tab=MIT-1-ov-file
-homepage: https://ipcheck.ing
+homepage: https://github.com/jason5ng32/MyIP
 min_os_version: "1.5.0"
 locales:
   zh-CN:
