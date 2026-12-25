@@ -6,7 +6,7 @@ source:
     revision: 7019f37d318c6fb9385111f963c99416de8f50f5
     tag: v8.4.0
 fingerprint: sha256:c4e422d6a166a17db161189fe8bdadede860473f6be3194e8238d85e0e812aa8
-status: packaged
+status: submitted
 images:
     - id: myip
       source_ref: docker.io/jason5ng32/myip:v8.4.0@sha256:791105ea5dd119524e790f9143f7cb5766f19f208c97263c043a0e8ea6277340
@@ -34,3 +34,18 @@ application:
 
         **Full Changelog**: https://github.com/jason5ng32/MyIP/compare/v8.3.0...v8.4.0
 packaged_at: 2026-12-25T19:20:55.196599744Z
+reviews:
+    - id: 26295
+      source:
+        kind: git
+        version: 8.4.0
+        ref: refs/tags/v8.4.0
+        revision: 7019f37d318c6fb9385111f963c99416de8f50f5
+        tag: v8.4.0
+      fingerprint: sha256:c4e422d6a166a17db161189fe8bdadede860473f6be3194e8238d85e0e812aa8
+      application_version: 8.4.1
+      lpk_sha256: 3f87bceccc8115056f311693cf21903025b792193fabf8f89ef674c1733f6fcc
+      status: waiting
+      created_at: 2026-12-25T19:21:16.26Z
+      submitted_at: 2026-12-25T19:21:16.405895617Z
+      checked_at: 2026-12-25T19:21:16.405896265Z
