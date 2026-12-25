@@ -1,11 +1,12 @@
 application:
   subdomain: myip
   routes:
-  - /=http://myip.jason5ng32.myip.lzcapp:18966
+    - /=http://myip.jason5ng32.myip.lzcapp:18966
   background_task: true
 services:
   myip:
     # 流水线 copy-image 后会改写为 registry.lazycat.cloud 官方引用
-    image: registry.lazycat.cloud/aixinyin/jason5ng32/myip:2441b3ca14e90dd2
+    # upstream: docker.io/jason5ng32/myip:v8.4.0@sha256:791105ea5dd119524e790f9143f7cb5766f19f208c97263c043a0e8ea6277340
+    image: registry.lazycat.cloud/peter/jason5ng32/myip:0440c7b26722fa35
     environment:
-    - ALLOWED_DOMAINS=myip.${LAZYCAT_BOX_DOMAIN}
+      - ALLOWED_DOMAINS=myip.${LAZYCAT_BOX_DOMAIN}

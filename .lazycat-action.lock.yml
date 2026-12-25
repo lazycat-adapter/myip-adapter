@@ -1,0 +1,36 @@
+version: 2
+source:
+    kind: git
+    version: 8.4.0
+    ref: refs/tags/v8.4.0
+    revision: 7019f37d318c6fb9385111f963c99416de8f50f5
+    tag: v8.4.0
+fingerprint: sha256:c4e422d6a166a17db161189fe8bdadede860473f6be3194e8238d85e0e812aa8
+status: packaged
+images:
+    - id: myip
+      source_ref: docker.io/jason5ng32/myip:v8.4.0@sha256:791105ea5dd119524e790f9143f7cb5766f19f208c97263c043a0e8ea6277340
+      source_digest: sha256:791105ea5dd119524e790f9143f7cb5766f19f208c97263c043a0e8ea6277340
+      runtime_ref: registry.lazycat.cloud/peter/jason5ng32/myip:0440c7b26722fa35
+application:
+    package: jason5ng32.myip
+    version: 8.4.1
+    lpk_sha256: 3f87bceccc8115056f311693cf21903025b792193fabf8f89ef674c1733f6fcc
+    changelog: |-
+        Upstream 8.4.1
+        ## What's Changed
+        * New tool: Cyber Archetype Atlas. Four quick checks of your browser and network reveal which of the 16 Cyber Archetypes you are and how rare it is, with a poster to share
+        * Faster loading on your first visit
+        * For self-hosters: a one-step deploy command that can run on a schedule and deploys only when there is an update
+        * Service Status and Network Connectivity now cover more services
+        * Screenshots are sharper on high-resolution screens
+        * Fixed some issues
+
+        ## New Contributors
+        * @arindammaity467 made their first contribution in https://github.com/jason5ng32/MyIP/pull/590
+        * @wahyusmktel made their first contribution in https://github.com/jason5ng32/MyIP/pull/588
+        * @andretorresdg made their first contribution in https://github.com/jason5ng32/MyIP/pull/591
+        * @Ryuto-dev made their first contribution in https://github.com/jason5ng32/MyIP/pull/594
+
+        **Full Changelog**: https://github.com/jason5ng32/MyIP/compare/v8.3.0...v8.4.0
+packaged_at: 2026-12-25T19:20:55.196599744Z

@@ -1,5 +1,5 @@
 package: jason5ng32.myip
-version: 8.4.0
+version: 8.4.1
 name: MyIP
 description: A Better IP Toolbox
 author: jason5ng32
@@ -15,6 +15,6 @@ locales:
     description: A better IP toolbox with IP lookup, connectivity, DNS leak, WebRTC and more.
 permissions:
   required:
-  - net.internet
+    - net.internet
   optional:
-  - net.lan
+    - net.lan
